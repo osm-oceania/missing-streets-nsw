@@ -1,5 +1,3 @@
-import { promises as fs } from 'node:fs';
-import { dirname } from 'node:path';
 import { arcgisFeatureServerDownloader } from '@osm-conflation-engine/cli';
 import { rawFile } from './const.js';
 
@@ -58,7 +56,6 @@ export interface RawNswData {
   Shape__Length: number;
 }
 
-await fs.mkdir(dirname(rawFile), { recursive: true });
 await arcgisFeatureServerDownloader(
   'https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Transport_Theme/FeatureServer/5',
   rawFile,

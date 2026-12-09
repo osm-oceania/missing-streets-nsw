@@ -23,7 +23,8 @@ const config: Config = {
       'https://portal.spatial.nsw.gov.au/portal/home/webmap/viewer.html?useExisting=1&layers=66fabd8c23074ecc85883e0086419adc',
     license_waiver_url:
       'https://osm.wiki/Contributors#New_South_Wales_Spatial_Services',
-    // image: 'https://upload.wikimedia.org/wikipedia/commons/8/81/Mundi_Mundi_-_panoramio.jpg',
+    image_url:
+      'https://upload.wikimedia.org/wikipedia/commons/8/81/Mundi_Mundi_-_panoramio.jpg',
     default_imagery: 'NSW_LPI_BaseMap',
   },
   source_data: {
